@@ -165,10 +165,10 @@
             #binding-cells = <0>;
             bindings =
                 <&macro_press>,
-                <&kp LCTRL &mo 2>,
+                <&kp LCTRL &mo 3>,
                 <&macro_pause_for_release>,
                 <&macro_release>,
-                <&kp LCTRL &mo 2>;
+                <&kp LCTRL &mo 3>;
 
             label = "CTRL_PLUS_NUMBERS";
             wait-ms = <0>;
@@ -188,12 +188,22 @@
 
             bindings = <
 &kp SINGLE_QUOTE  &kp Q         &kp W        &kp E                 &kp R                     &kp T       &kp DELETE  &kp Y            &kp U          &kp I        &kp O    &kp P
-&esc_tidle        &kp A         &hrm LGUI S  &hrm LSHIFT D         &hrm LEFT_ALT F           &hrl 4 G    &kp BSPC    &hrm LEFT_ALT H  &hrm LSHIFT J  &hrm LGUI K  &kp L    &kp SEMI
-&sl 5             &hrm LCTRL Z  &kp X        &kp C                 &kp V                     &kp B       &kp FSLH    &hrm LCTRL N     &kp M          &kp COMMA    &kp DOT  &ctrl_plus_numbers
-                                             &kp LC(LA(LS(LGUI)))  &hrm LS(LA(LCTRL)) SPACE  &sl 1       &kp RET     &hrm LSHIFT TAB  &sl 2
+&esc_tidle        &kp A         &hrm LGUI S  &hrm LSHIFT D         &hrm LEFT_ALT F           &hrl 5 G    &kp BSPC    &hrm LEFT_ALT H  &hrm LSHIFT J  &hrm LGUI K  &kp L    &kp SEMI
+&sl 6             &hrm LCTRL Z  &kp X        &kp C                 &kp V                     &kp B       &kp FSLH    &hrm LCTRL N     &kp M          &kp COMMA    &kp DOT  &ctrl_plus_numbers
+                                             &kp LC(LA(LS(LGUI)))  &hrm LS(LA(LCTRL)) SPACE  &sl 2       &kp RET     &hrm LSHIFT TAB  &sl 3
             >;
 
             label = "BASE";
+        };
+
+        Game {
+            label = "game";
+            bindings = <
+&kp SINGLE_QUOTE  &kp Q  &kp W  &kp E      &kp R      &kp T    &kp DELETE  &kp Y    &kp U  &kp I      &kp O    &kp P
+&esc_tidle        &kp A  &kp S  &kp D      &kp F      &kp G    &kp BSPC    &kp H    &kp J  &kp K      &kp L    &kp SEMI
+&kp LSHFT         &kp Z  &kp X  &kp C      &kp V      &kp B    &kp FSLH    &kp N    &kp M  &kp COMMA  &kp DOT  &ctrl_plus_numbers
+                                &kp LCTRL  &kp SPACE  &sl 2    &kp RET     &kp TAB  &sl 3
+            >;
         };
 
         CODE {
@@ -207,7 +217,7 @@
 &none  &kp EXCL     &kp AT        &kp HASH       &kp DLLR  &none    &kp CARET  &kp PLUS        &kp LPAR  &kp RPAR  &kp QUESTION  &kp GRAVE
 &to 0  &kp PERCENT  &kp ASTERISK  &kp AMPERSAND  &kp PIPE  &none    &kp MINUS  &kp EQUAL       &kp LBRC  &kp RBRC  &kp COLON     &none
 &none  &kp BSLH     &kp LT        &kp GT         &none     &none    &kp BSLH   &kp UNDERSCORE  &kp LBKT  &kp RBKT  &none         &none
-                                  &to 7          &none     &none    &to 0      &kp LSHFT       &none
+                                  &to 1          &none     &none    &to 0      &kp LSHFT       &none
             >;
 
             label = "CODE";
@@ -262,16 +272,6 @@
 &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
                         &trans  &trans  &trans    &trans  &trans  &trans
-            >;
-        };
-
-        Game {
-            label = "game";
-            bindings = <
-&kp SINGLE_QUOTE  &kp Q  &kp W  &kp E      &kp R      &kp T    &kp DELETE  &kp Y    &kp U  &kp I      &kp O    &kp P
-&esc_tidle        &kp A  &kp S  &kp D      &kp F      &kp G    &kp BSPC    &kp H    &kp J  &kp K      &kp L    &kp SEMI
-&kp LSHFT         &kp Z  &kp X  &kp C      &kp V      &kp B    &kp FSLH    &kp N    &kp M  &kp COMMA  &kp DOT  &ctrl_plus_numbers
-                                &kp LCTRL  &kp SPACE  &sl 1    &kp RET     &kp TAB  &sl 2
             >;
         };
     };
